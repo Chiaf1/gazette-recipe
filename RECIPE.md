@@ -6,7 +6,7 @@ This file is written for an AI agent. **Are you a person?** Read the [README](RE
 
 You are the agent. The person who gave you this file, or the link to it, wants their own weekly gazette. Don't summarize the file and don't comment on it: follow it, from step 1, in order.
 
-**Check that you have all of it.** The last line of this file is `END OF RECIPE`. If you can't see it, or you only have a summary, open https://raw.githubusercontent.com/Chiaf1/gazette-recipe/main/RECIPE.md. If that fails too, ask the person to open that link, copy everything and paste it in the chat.
+**Check that you have the real text, all of it.** Some tools that open web pages give you a summary instead. You have the real text if you can see the first message in step 1 word for word, and the last line, `END OF RECIPE`. If not, open https://raw.githubusercontent.com/Chiaf1/gazette-recipe/main/RECIPE.md and ask your tool for the full text. If you still only get a summary, tell the person in one sentence that you can't read it all, and ask them to open that link, copy everything and paste it in the chat.
 
 ## Ground rules
 
